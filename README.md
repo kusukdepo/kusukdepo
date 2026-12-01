@@ -1,108 +1,90 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:3a2c0f,100:d4af37&height=230&section=header&text=SHARI%20BHU&fontSize=72&fontColor=f5e6b8&fontAlignY=38&desc=Billionaire%20%C2%B7%20Fiscal%20timeline%20pending&descSize=20&descAlignY=60&descAlign=50&animation=fadeIn" width="100%" alt="Shari Bhu"/>
-
 <a href="https://github.com/kusukdepo">
-  <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=24&duration=3200&pause=900&color=D4AF37&center=true&vCenter=true&width=720&lines=Computer+scientist.;Entrepreneur.+Philanthropist.;Majority+shareholder+of+my+own+attention+span.;I+don't+predict+the+future.+I+manufacture+it.;Forbes%2C+please+use+a+decent+photograph." alt="Typing headline"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kusukdepo/kusukdepo/gh-pages/dark_mode.svg">
+    <img alt="shari@billionaire — a neofetch-style profile card" src="https://raw.githubusercontent.com/kusukdepo/kusukdepo/gh-pages/light_mode.svg">
+  </picture>
 </a>
 
-<br/>
+<img src="./assets/ticker.svg" width="100%" alt="Live market data: $SHARI up 420.69%, $SLEEP down 87%"/>
 
-<img src="https://img.shields.io/badge/%24SHARI-%E2%96%B2%20UNDERVALUED-d4af37?style=for-the-badge&labelColor=000000" alt="$SHARI undervalued"/>
-<img src="https://img.shields.io/badge/MARKET%20CAP-PENDING-d4af37?style=for-the-badge&labelColor=000000" alt="Market cap pending"/>
-<img src="https://img.shields.io/badge/STATUS-BUILDING-d4af37?style=for-the-badge&labelColor=000000" alt="Status building"/>
-<img src="https://komarev.com/ghpvc/?username=kusukdepo&label=INVESTOR%20VISITS&color=d4af37&style=for-the-badge&abbreviated=true" alt="Profile views"/>
+<h2 align="center">An Official Biography Nobody Authorized</h2>
+<p align="center"><sub>FOR IMMEDIATE RELEASE · UNVERIFIED BY ANY REPUTABLE SOURCE · ESPECIALLY NOT FORBES</sub></p>
 
-</div>
+### `I.` Origin Story
 
-<br/>
+I entered the world through a nine-month private incubation program. The launch was successful, although early reviewers noted the product could not walk, could not talk, and cried through every board meeting.
 
-<h1 align="center">An Official Biography Nobody Authorized</h1>
+My first acquisition was a blanket. I still hold it. I will never sell.
 
-<p align="center"><i>For immediate release. Unverified by any reputable source.</i></p>
+My second was the unconditional financial backing of two private investors, commonly referred to as parents. They are still waiting on returns. They have been told the returns are "in the pipeline."
 
----
+At five, I resigned from kindergarten to pursue opportunities in a more competitive academic market. The institution continues to operate in my absence. Analysts agree it was never the same.
 
-### 📜 Early Life
-
-I entered the world through a nine-month private incubation program. The launch was successful, although the initial product lacked mobility, verbal communication, and basic regulatory awareness.
-
-My first acquisition was a blanket. My second was the unconditional financial support of two private investors, commonly referred to as parents.
-
-At the age of five, I resigned from kindergarten to pursue opportunities in a more competitive academic market. The institution continues to operate in my absence.
-
-### 💰 Financial Position
+### `II.` Financial Position
 
 > **I am a billionaire. My bank account and I are simply operating in different fiscal timelines.**
 
-I maintain excellent relations with the world's leading financial institutions. Several of them email me regularly, particularly when my balance falls below certain thresholds.
+I maintain excellent relations with the world's leading financial institutions. Several of them email me daily, usually with the subject line *"Low Balance Alert."*
 
-I have never lost a business negotiation with Jeff Bezos. Our negotiations have yet to commence.
+I have never lost a negotiation with Jeff Bezos. Negotiations have yet to commence. Frankly, he's stalling.
 
-I was named TIME Magazine's Person of the Year in 2006. Out of respect for other accomplished individuals, I rarely mention this.
+I was named TIME's Person of the Year in 2006. Look it up. The cover says "You." I rarely bring it up, out of respect for the other six and a half billion winners.
 
-I am a computer scientist, entrepreneur, philanthropist, and the majority shareholder of my own attention span.
+My investment strategy is 100% concentrated in myself. The asset is volatile, chronically sleep-deprived, and fundamentally undervalued. Diversification is for people with doubts.
 
-My investment strategy is heavily concentrated in myself. The asset is volatile, occasionally sleep-deprived, but fundamentally undervalued.
+### `III.` Lifestyles of the Rich & Pending
 
-### 🏛️ Lifestyle
+I fly commercial because every billionaire should occasionally experience the consequences of public infrastructure. Also, the jet is on backorder.
 
-I travel commercially because I believe every billionaire should occasionally experience the consequences of public infrastructure.
+I attend college not for financial security, but so historians can later confirm that I was, in fact, there.
 
-I attend college not for financial security, but because I enjoy having historians who can later confirm that I was, in fact, there.
+My bedroom is technically a multinational headquarters. "Multinational" refers to the geographic distribution of my server infrastructure.
 
-My bedroom is technically a multinational headquarters. The multinational part refers to the geographical distribution of my server infrastructure.
+I have asked Forbes to respect my privacy by not contacting me. They have complied with remarkable enthusiasm.
 
-I have instructed Forbes to respect my privacy by not contacting them.
+My daily routine: wake up, conduct business, advance civilization, microwave something, advance civilization slightly less.
 
-My daily routine consists of waking up, conducting business, advancing civilization, and occasionally microwaving something.
+### `IV.` Business Philosophy
 
-### 🧠 Business Philosophy
+I am deeply passionate about wealth redistribution, beginning with its redistribution toward me.
 
-I am particularly passionate about wealth redistribution, preferably beginning with its redistribution toward me.
+> **I don't have competitors. I have people conducting parallel research into my future market share.**
 
-> **I do not have competitors. I have people conducting parallel research into my future market share.**
+Failure is an expensive form of education. Fortunately, I am an aggressive investor in education. My portfolio is extremely educated.
 
-I consider failure an expensive form of education. Fortunately, I am an aggressive investor in education.
+I believe in a humble lifestyle. My bank makes this effortless.
 
-I believe in maintaining a humble lifestyle. This is currently made considerably easier by my financial institution.
+I don't predict the future. I fine-tune it.
 
-I have no interest in predicting the future. I am somewhat occupied with manufacturing it.
+My ambitions have been described as unrealistic. Reality was not consulted during the planning phase and will be notified in due course.
 
-My ambitions have been described as unrealistic. Fortunately, reality has never been consulted during the planning phase.
+### `V.` Risk Factors
 
-### 🗿 Legacy
+<sub>As required by absolutely no regulator.</sub>
+
+- Founder may enter a 14-hour build session and forget food exists.
+- Founder's confidence is not backed by any central bank.
+- Past performance is not indicative of future results. Neither is current performance.
+- Most operations are classified. (They're private repos.)
+
+### `VI.` Current Holdings
+
+| Holding | Sector | Valuation | Status |
+|:--|:--|:--|:--|
+| Stealth Co. #1 | Artificial Intelligence | Vibes-based | 🔒 Classified |
+| Stealth Co. #2 | Real Estate Tech | Pre-revenue, post-confidence | 🔒 Classified |
+| Stealth Co. #3 | Healthcare AI | Saving lives (pending) | 🔒 Classified |
+| Stealth Co. #4 | Games | Fun, allegedly | 🔒 Classified |
+| The Blanket | Textiles | Priceless | 🧸 First acquisition. Not for sale. |
+| Sleep Schedule | Wellness | $0.00 | 📉 Delisted |
+
+### `VII.` Legacy
 
 I intend to leave behind companies, scientific institutions, libraries, and at least one building so unnecessarily large that future generations question its original purpose.
 
-I am not working toward becoming successful. I am documenting the administrative process through which the world becomes aware of it.
+I am not working toward becoming successful. I am completing the paperwork through which the world becomes aware of it.
 
-> **My autobiography is currently being written in real time. The early chapters are available for free on GitHub.**
-
----
-
-### 📈 Current Holdings
-
-| Holding | Sector | Status |
-|:--|:--|:--|
-| Stealth Co. #1 | Artificial Intelligence | 🔒 Classified |
-| Stealth Co. #2 | Real Estate Tech | 🔒 Classified |
-| Stealth Co. #3 | Healthcare AI | 🔒 Classified |
-| Stealth Co. #4 | Games | 🔒 Classified |
-| Stealth Co. #5 | Hardware | 🔒 Classified |
-| My attention span | Diversified | 📉 Volatile |
-
-### 🏗️ Infrastructure
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,rust,python,swift,postgres,prisma,docker,vercel,tauri&theme=dark" alt="Tech stack"/>
-</p>
-
-### 📊 Quarterly Earnings Report
-
-<div align="center">
-  <img height="180" src="https://streak-stats.demolab.com?user=kusukdepo&hide_border=true&background=0d0d0d&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=e8e0c8&currStreakNum=f5e6b8&sideNums=f5e6b8&dates=8a7f66&stroke=3a2c0f" alt="GitHub streak"/>
-</div>
+> **This autobiography is being written in real time. The early chapters are available for free on GitHub. Later chapters will be behind a paywall.**
 
 <br/>
 
@@ -112,8 +94,4 @@ I am not working toward becoming successful. I am documenting the administrative
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/kusukdepo/kusukdepo/output/github-contribution-grid-snake-dark.svg"/>
 </picture>
 
----
-
-<h2 align="center"><b>Forbes, please use a decent photograph.</b></h2>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4af37,50:3a2c0f,100:000000&height=120&section=footer" width="100%" alt=""/>
+<img src="./assets/footer.svg" width="100%" alt="Forbes, please use a decent photograph."/>
