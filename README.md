@@ -101,8 +101,7 @@ I am not working toward becoming successful. I am documenting the administrative
 ### 📊 Quarterly Earnings Report
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kusukdepo&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0d0d0d&title_color=d4af37&icon_color=d4af37&text_color=e8e0c8&custom_title=Shareholder%20Letter" alt="GitHub stats"/>
-  <img height="170" src="https://streak-stats.demolab.com?user=kusukdepo&hide_border=true&background=0d0d0d&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=e8e0c8&currStreakNum=f5e6b8&sideNums=f5e6b8&dates=8a7f66&stroke=3a2c0f" alt="GitHub streak"/>
+  <img height="180" src="https://streak-stats.demolab.com?user=kusukdepo&hide_border=true&background=0d0d0d&ring=d4af37&fire=d4af37&currStreakLabel=d4af37&sideLabels=e8e0c8&currStreakNum=f5e6b8&sideNums=f5e6b8&dates=8a7f66&stroke=3a2c0f" alt="GitHub streak"/>
 </div>
 
 <br/>
