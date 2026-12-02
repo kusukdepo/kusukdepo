@@ -22,6 +22,4 @@ I'm being built. Ask me again next year.
 
 The future. I don't predict it. I fine-tune it.
 
-<img src="https://hits.sh/github.com/kusukdepo/riddle-answer.svg?label=solved%20by&color=00ff6a&labelColor=010604&style=flat-square" loading="lazy" alt=""/>
-
 </details>
