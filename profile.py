@@ -15,12 +15,12 @@ WIDTH = 56  # characters in the info column
 
 THEMES = {
     "dark": {
-        "bg": "#0d0d0f", "border": "#2a2418", "ascii": "#c9a24a", "text": "#f3ead3",
+        "bg": "#0d0d0f", "border": "#2a2418", "text": "#f3ead3",
         "key": "#e8b84a", "value": "#f3ead3", "dots": "#4a4536", "head": "#e8b84a",
         "up": "#3ddc84", "down": "#ff5d5d",
     },
     "light": {
-        "bg": "#f7f1e3", "border": "#e2d6b8", "ascii": "#9a7220", "text": "#2b2618",
+        "bg": "#f7f1e3", "border": "#e2d6b8", "text": "#2b2618",
         "key": "#9a6400", "value": "#2b2618", "dots": "#c4b693", "head": "#9a6400",
         "up": "#1a7f37", "down": "#cf222e",
     },
@@ -113,7 +113,6 @@ def header(title: str) -> str:
 
 def render(theme: dict, stats: dict, today: date) -> str:
     font = lambda w: base64.b64encode((ROOT / f"assets/jbmono-{w}.woff2").read_bytes()).decode()  # noqa: E731
-    ascii_rows = (ROOT / "assets/ascii.txt").read_text().splitlines()
     fmt = lambda n: f"{n:,}"  # noqa: E731
 
     info = [
@@ -144,22 +143,18 @@ def render(theme: dict, stats: dict, today: date) -> str:
         kv("Code shipped", f"{stats['bytes'] / 1_000_000:.1f} MB in {stats['languages']} languages"),
     ]
 
-    line_h, top, x_info = 20, 34, 448
-    height = top + line_h * (max(len(info), len(ascii_rows)) + 1) + 8
-    ascii_svg = "".join(
-        f'<tspan x="22" y="{top + i * line_h}">{esc(r)}</tspan>' for i, r in enumerate(ascii_rows)
-    )
+    line_h, top, x_info, w = 20, 40, 32, 568
+    height = top + line_h * (len(info) + 1) + 14
     info_svg = "".join(
         f'<tspan x="{x_info}" y="{top + i * line_h}">{line}</tspan>' for i, line in enumerate(info) if line
     )
     prompt_y = top + len(info) * line_h + line_h
     t = theme
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}" font-family="JB, ui-monospace, Menlo, Consolas, monospace" font-size="15px">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{height}" viewBox="0 0 {w} {height}" font-family="JB, ui-monospace, Menlo, Consolas, monospace" font-size="15px">
 <style>
 @font-face{{font-family:JB;font-weight:400;src:url(data:font/woff2;base64,{font(400)}) format('woff2');}}
 @font-face{{font-family:JB;font-weight:700;src:url(data:font/woff2;base64,{font(700)}) format('woff2');}}
 text,tspan{{white-space:pre}}
-.a{{fill:{t['ascii']}}}
 .k{{fill:{t['key']};font-weight:700}}
 .v{{fill:{t['value']}}}
 .d{{fill:{t['dots']}}}
@@ -168,9 +163,8 @@ text,tspan{{white-space:pre}}
 @keyframes blink{{0%,49%{{opacity:1}}50%,100%{{opacity:0}}}}
 .cur{{animation:blink 1.1s steps(1) infinite}}
 </style>
-<rect width="1000" height="{height}" rx="16" fill="{t['bg']}"/>
-<rect x=".5" y=".5" width="999" height="{height - 1}" rx="16" fill="none" stroke="{t['border']}"/>
-<text class="a">{ascii_svg}</text>
+<rect width="{w}" height="{height}" rx="16" fill="{t['bg']}"/>
+<rect x=".5" y=".5" width="{w - 1}" height="{height - 1}" rx="16" fill="none" stroke="{t['border']}"/>
 <text fill="{t['text']}" >{info_svg}</text>
 <text x="{x_info}" y="{prompt_y}"><tspan class="p">shari@billionaire</tspan><tspan class="d">:</tspan><tspan class="k">~</tspan><tspan class="v">$ </tspan><tspan class="v cur">█</tspan></text>
 </svg>

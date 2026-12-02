@@ -5,93 +5,63 @@
   </picture>
 </a>
 
-<img src="./assets/ticker.svg" width="100%" alt="Live market data: $SHARI up 420.69%, $SLEEP down 87%"/>
+## 2026 Letter to Shareholders
 
-<h2 align="center">An Official Biography Nobody Authorized</h2>
-<p align="center"><sub>FOR IMMEDIATE RELEASE · UNVERIFIED BY ANY REPUTABLE SOURCE · ESPECIALLY NOT FORBES</sub></p>
+To our shareholders (Mom, Dad),
 
-### `I.` Origin Story
+Every great company starts in a garage. I didn't have a garage. I started in a bedroom, which I believe shows superior capital efficiency.
 
-I entered the world through a nine-month private incubation program. The launch was successful, although early reviewers noted the product could not walk, could not talk, and cried through every board meeting.
+It is still Day 1. It has been Day 1 for several years. My sleep schedule can confirm this.
 
-My first acquisition was a blanket. I still hold it. I will never sell.
+**This year we:**
 
-My second was the unconditional financial backing of two private investors, commonly referred to as parents. They are still waiting on returns. They have been told the returns are "in the pipeline."
+- Shipped 2,000+ commits across 27 repositories. 25 of them are private. The market is not ready.
+- Held a $1B valuation on $0 revenue. Analysts call this "pre-revenue." I call it conviction.
+- Grew headcount from 1 to 1. Zero layoffs. Zero meetings. Industry-leading culture.
+- Relocated global headquarters from my bed to my desk, a distance of four feet. International expansion is next.
 
-At five, I resigned from kindergarten to pursue opportunities in a more competitive academic market. The institution continues to operate in my absence. Analysts agree it was never the same.
+**On competition.** I don't have competitors. I have people doing unpaid research into my future market share.
 
-### `II.` Financial Position
+**On Jeff Bezos.** I have never lost a negotiation to him. We have not negotiated. He knows why.
 
-> **I am a billionaire. My bank account and I are simply operating in different fiscal timelines.**
+**On banking.** My bank emails me every week about a "low balance." They don't understand long-term thinking.
 
-I maintain excellent relations with the world's leading financial institutions. Several of them email me daily, usually with the subject line *"Low Balance Alert."*
+**On failure.** Failure is just expensive education. I am the most aggressive investor in education in my zip code.
 
-I have never lost a negotiation with Jeff Bezos. Negotiations have yet to commence. Frankly, he's stalling.
+**On humility.** I fly commercial. It keeps me grounded. Literally. The jet is backordered.
 
-I was named TIME's Person of the Year in 2006. Look it up. The cover says "You." I rarely bring it up, out of respect for the other six and a half billion winners.
+**On awards.** I am a former TIME Person of the Year (2006). The cover said "You." I checked. I don't bring it up.
 
-My investment strategy is 100% concentrated in myself. The asset is volatile, chronically sleep-deprived, and fundamentally undervalued. Diversification is for people with doubts.
+**On the future.** I don't predict it. I ship it, then I write the postmortem.
 
-### `III.` Lifestyles of the Rich & Pending
+Our mission is unchanged: make humanity multiplanetary, starting with my room, which already has its own ecosystem.
 
-I fly commercial because every billionaire should occasionally experience the consequences of public infrastructure. Also, the jet is on backorder.
+Finally, thank you to our earliest investors, who funded this company for eighteen years with no equity, no board seat, and frequent requests that I "go outside."
 
-I attend college not for financial security, but so historians can later confirm that I was, in fact, there.
+Still Day 1,<br/>
+**Shari**<br/>
+<sub>Founder, CEO, CTO, Head of Microwave, and entire workforce</sub>
 
-My bedroom is technically a multinational headquarters. "Multinational" refers to the geographic distribution of my server infrastructure.
+## Posted at 3am
 
-I have asked Forbes to respect my privacy by not contacting me. They have complied with remarkable enthusiasm.
+> **Shari** `@kusukdepo` · 3:07 AM<br/>
+> mass-deleted 40,000 lines of code tonight. company is now 40,000 lines more efficient. this is called leadership
 
-My daily routine: wake up, conduct business, advance civilization, microwave something, advance civilization slightly less.
+> **Shari** `@kusukdepo` · 3:22 AM<br/>
+> most people won't understand this post. that's fine. the ones who do are already building
 
-### `IV.` Business Philosophy
+> **Shari** `@kusukdepo` · 3:41 AM<br/>
+> hiring: 10x engineer. must be me.
 
-I am deeply passionate about wealth redistribution, beginning with its redistribution toward me.
+> **Shari** `@kusukdepo` · 3:58 AM<br/>
+> the microwave is the most important invention of the 20th century and nobody is talking about it
 
-> **I don't have competitors. I have people conducting parallel research into my future market share.**
+> **Shari** `@kusukdepo` · 4:16 AM<br/>
+> "if you're not embarrassed by v1, you shipped too late." i have never been embarrassed. i have shipped very late
 
-Failure is an expensive form of education. Fortunately, I am an aggressive investor in education. My portfolio is extremely educated.
-
-I believe in a humble lifestyle. My bank makes this effortless.
-
-I don't predict the future. I fine-tune it.
-
-My ambitions have been described as unrealistic. Reality was not consulted during the planning phase and will be notified in due course.
-
-### `V.` Risk Factors
-
-<sub>As required by absolutely no regulator.</sub>
-
-- Founder may enter a 14-hour build session and forget food exists.
-- Founder's confidence is not backed by any central bank.
-- Past performance is not indicative of future results. Neither is current performance.
-- Most operations are classified. (They're private repos.)
-
-### `VI.` Current Holdings
-
-| Holding | Sector | Valuation | Status |
-|:--|:--|:--|:--|
-| Stealth Co. #1 | Artificial Intelligence | Vibes-based | 🔒 Classified |
-| Stealth Co. #2 | Real Estate Tech | Pre-revenue, post-confidence | 🔒 Classified |
-| Stealth Co. #3 | Healthcare AI | Saving lives (pending) | 🔒 Classified |
-| Stealth Co. #4 | Games | Fun, allegedly | 🔒 Classified |
-| The Blanket | Textiles | Priceless | 🧸 First acquisition. Not for sale. |
-| Sleep Schedule | Wellness | $0.00 | 📉 Delisted |
-
-### `VII.` Legacy
-
-I intend to leave behind companies, scientific institutions, libraries, and at least one building so unnecessarily large that future generations question its original purpose.
-
-I am not working toward becoming successful. I am completing the paperwork through which the world becomes aware of it.
-
-> **This autobiography is being written in real time. The early chapters are available for free on GitHub. Later chapters will be behind a paywall.**
+> **Shari** `@kusukdepo` · 4:44 AM<br/>
+> my ambitions have been called unrealistic. reality was not consulted during the planning phase
 
 <br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kusukdepo/kusukdepo/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kusukdepo/kusukdepo/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/kusukdepo/kusukdepo/output/github-contribution-grid-snake-dark.svg"/>
-</picture>
 
 <img src="./assets/footer.svg" width="100%" alt="Forbes, please use a decent photograph."/>
