@@ -1,3 +1,5 @@
-### can't talk about what i'm building. signed an NDA with myself.
+**currently** — stealth<br/>
+**previously** — also stealth<br/>
+**next** — you'll see
 
-<sub>if you're reading this, you're early.</sub>
+<sub>can't say more. signed an NDA with myself.</sub>
