@@ -1,11 +1,22 @@
-<a href="https://github.com/kusukdepo">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kusukdepo/kusukdepo/gh-pages/dark_mode.svg">
-    <img alt="shari@billionaire — a neofetch-style profile card" src="https://raw.githubusercontent.com/kusukdepo/kusukdepo/gh-pages/light_mode.svg">
-  </picture>
-</a>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kusukdepo/kusukdepo/gh-pages/hero.svg" width="100%" alt="the dark horse."/>
+</p>
 
-## 2026 Letter to Shareholders
+<p align="center">
+  <img src="./assets/redacted.svg" width="100%" alt="Active operations. Details withheld until launch."/>
+</p>
+
+```text
+-----BEGIN SEALED STATEMENT-----
+sha256  d95972aca1d814ebedd4961a899987fd152c62952d3eee38d73bf533bf8f57ad
+sealed  2026-12-01
+opens   when it ships
+-----END SEALED STATEMENT-----
+```
+
+<details>
+<summary><b>📁 DECLASSIFIED — 2026 letter to shareholders</b></summary>
+<br/>
 
 To our shareholders (Mom, Dad),
 
@@ -42,7 +53,11 @@ Still Day 1,<br/>
 **Shari**<br/>
 <sub>Founder, CEO, CTO, Head of Microwave, and entire workforce</sub>
 
-## Posted at 3am
+</details>
+
+<details>
+<summary><b>📁 DECLASSIFIED — intercepted posts, 3–5 AM</b></summary>
+<br/>
 
 > **Shari** `@kusukdepo` · 3:07 AM<br/>
 > mass-deleted 40,000 lines of code tonight. company is now 40,000 lines more efficient. this is called leadership
@@ -61,6 +76,8 @@ Still Day 1,<br/>
 
 > **Shari** `@kusukdepo` · 4:44 AM<br/>
 > my ambitions have been called unrealistic. reality was not consulted during the planning phase
+
+</details>
 
 <br/>
 
