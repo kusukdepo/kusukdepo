@@ -1,1 +1,158 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><link rel="icon" href="/kusukdepo/favicon.ico"/><meta name="viewport" content="width=device-width,initial-scale=1"/><meta name="theme-color" content="#000000"/><meta name="description" content="Web site created using create-react-app"/><link rel="apple-touch-icon" href="/kusukdepo/logo192.png"/><link rel="manifest" href="/kusukdepo/manifest.json"/><title>React App</title><script defer="defer" src="/kusukdepo/static/js/main.f7c49781.js"></script><link href="/kusukdepo/static/css/main.f855e6bc.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>kusukdepo@stealth</title>
+<meta name="description" content="I labor on a thing I may not name.">
+<meta name="theme-color" content="#010604">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23010604'/%3E%3Ctext x='2' y='13' font-family='monospace' font-size='13' fill='%2300ff6a'%3E%3E_%3C/text%3E%3C/svg%3E">
+<style>
+@font-face { font-family: JB; src: url(fonts/jbmono-400.woff2) format("woff2"); font-weight: 400; }
+@font-face { font-family: JB; src: url(fonts/jbmono-700.woff2) format("woff2"); font-weight: 700; }
+:root { --g: #00ff6a; --t: #b8ffd0; --dim: #0a6b34; --bg: #010604; }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--bg); color: var(--t); font: 400 16px/1.7 JB, ui-monospace, Menlo, monospace; overflow: hidden; }
+#rain { position: fixed; inset: 0; width: 100%; height: 100%; opacity: .5; }
+.fx { position: fixed; inset: 0; pointer-events: none; }
+.scan { background: repeating-linear-gradient(0deg, rgba(0,0,0,.35) 0 1px, transparent 1px 3px); }
+.vig { background: radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.85) 100%); }
+.sweep { background: linear-gradient(180deg, transparent, rgba(0,255,106,.05), transparent); height: 120px; animation: sweep 6s linear infinite; }
+@keyframes sweep { from { transform: translateY(-120px); } to { transform: translateY(100vh); } }
+.flick { animation: flick 7s infinite; background: rgba(0,255,106,.015); }
+@keyframes flick { 0%, 97%, 100% { opacity: 0; } 98% { opacity: 1; } }
+
+#win { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); width: min(820px, 94vw); height: min(560px, 86vh);
+  background: rgba(2, 11, 6, .92); border: 1px solid rgba(0,255,106,.4); border-radius: 10px;
+  box-shadow: 0 0 40px rgba(0,255,106,.12), inset 0 0 60px rgba(0,255,106,.04); display: flex; flex-direction: column; }
+#bar { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-bottom: 1px solid rgba(0,255,106,.2); }
+#bar i { width: 11px; height: 11px; border-radius: 50%; display: block; }
+#bar span { flex: 1; text-align: center; font-size: 12px; letter-spacing: 2px; color: var(--dim); margin-right: 50px; }
+#out { flex: 1; overflow-y: auto; padding: 18px 26px 10px; text-shadow: 0 0 6px rgba(0,255,106,.45); scrollbar-width: none; }
+#out::-webkit-scrollbar { display: none; }
+.l { white-space: pre-wrap; word-break: break-word; min-height: 1.7em; }
+.p { color: var(--g); font-weight: 700; }
+.ok { color: var(--g); }
+.dim { color: var(--dim); }
+.err { color: #ff5d5d; }
+.big { color: var(--g); font-weight: 700; font-size: 22px; letter-spacing: 6px; }
+a { color: var(--g); }
+#in { display: flex; padding: 0 26px 18px; text-shadow: 0 0 6px rgba(0,255,106,.45); }
+#in.hidden { visibility: hidden; }
+#cmd { flex: 1; background: transparent; border: 0; outline: 0; color: var(--t); font: inherit; caret-color: var(--g); padding: 0 0 0 .6em; }
+@media (max-width: 600px) { html, body { font-size: 13px; } #out { padding: 14px 16px 8px; } #in { padding: 0 16px 14px; } }
+</style>
+</head>
+<body>
+<canvas id="rain"></canvas>
+<div class="fx flick"></div>
+<main id="win" aria-live="polite">
+  <div id="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span>kusukdepo@stealth</span></div>
+  <div id="out"></div>
+  <form id="in" class="hidden" autocomplete="off"><span class="p">~/classified $</span><input id="cmd" aria-label="command" spellcheck="false" autocapitalize="off"></form>
+</main>
+<div class="fx scan"></div>
+<div class="fx sweep"></div>
+<div class="fx vig"></div>
+<script>
+const rain = document.getElementById("rain");
+const ctx = rain.getContext("2d");
+const GLYPHS = "0123456789ABCDEF<>/{}[]=+*#$%&";
+let cols, drops, size;
+function fit() {
+  rain.width = innerWidth * devicePixelRatio; rain.height = innerHeight * devicePixelRatio;
+  size = 16 * devicePixelRatio; cols = Math.ceil(rain.width / size);
+  drops = Array.from({ length: cols }, () => Math.random() * -rain.height / size);
+}
+fit(); addEventListener("resize", fit);
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+function tick() {
+  ctx.fillStyle = "rgba(1, 6, 4, 0.09)"; ctx.fillRect(0, 0, rain.width, rain.height);
+  ctx.font = `${size}px JB, monospace`;
+  for (let i = 0; i < cols; i++) {
+    const y = drops[i] * size;
+    ctx.fillStyle = Math.random() < 0.06 ? "#e6fff0" : "#00ff6a";
+    ctx.fillText(GLYPHS[(Math.random() * GLYPHS.length) | 0], i * size, y);
+    if (y > rain.height && Math.random() > 0.975) drops[i] = 0;
+    drops[i] += 0.5 + (i % 5) * 0.12;
+  }
+}
+if (!reduce) setInterval(tick, 45); else tick();
+
+const out = document.getElementById("out");
+const form = document.getElementById("in");
+const input = document.getElementById("cmd");
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+function line(text = "", cls = "") {
+  const d = document.createElement("div"); d.className = "l " + cls; d.textContent = text;
+  out.appendChild(d); out.scrollTop = out.scrollHeight; return d;
+}
+async function type(text, cls = "", speed = 28) {
+  const d = line("", cls);
+  for (const ch of text) { d.textContent += ch; out.scrollTop = out.scrollHeight; await sleep(reduce ? 0 : speed); }
+}
+
+const POEM = [
+  "I labor on a thing I may not name,",
+  "for I have sworn an oath unto myself;",
+  "and should you ask, I'll answer you the same:",
+  "it waits, unspoken, on a private shelf.",
+  "",
+  "And should the world one day learn what I do,",
+  "remember this: the first to know was you.",
+];
+
+async function boot() {
+  const steps = [
+    "establishing secure channel", "verifying visitor", "loading classified index", "decrypting oath.txt",
+  ];
+  for (const s of steps) {
+    const d = line(`[ .. ] ${s}`, "dim");
+    await sleep(reduce ? 0 : 380 + Math.random() * 300);
+    d.textContent = `[ OK ] ${s}`; d.className = "l ok";
+  }
+  const bar = line("", "ok");
+  for (let i = 0; i <= 28; i++) { bar.textContent = `[${"█".repeat(i)}${" ".repeat(28 - i)}] ${Math.round(i / 28 * 100)}%`; await sleep(reduce ? 0 : 35); }
+  line();
+  line("ACCESS GRANTED", "big");
+  line();
+  await type("~/classified $ cat oath.txt", "p", 45);
+  line();
+  for (const l of POEM) l ? await type(l, "", 26) : line();
+  line();
+  line("type 'help' to look around.", "dim");
+  form.classList.remove("hidden"); input.focus();
+}
+
+const COMMANDS = {
+  help: () => ["whoami     who is this", "ls         list files", "cat <file> read a file", "status     what's happening", "github     back to github", "sudo reveal", "clear"],
+  whoami: () => ["kusukdepo. bound by an oath to myself."],
+  ls: () => ["oath.txt    ████████/    ██████/    ███████████.md"],
+  status: () => ["building.", "eta: classified."],
+  github: () => { location.href = "https://github.com/kusukdepo"; return ["redirecting..."]; },
+  clear: () => { out.innerHTML = ""; return []; },
+  sudo: args => args[0] === "reveal" ? ["[sudo] password for visitor:", "access denied. not yet.", "this incident will be remembered."] : ["sudo: what are you trying to do?"],
+  cat: args => {
+    if (!args[0]) return ["cat: which file?"];
+    if (args[0] === "oath.txt") return [...POEM];
+    return [`cat: ${args[0]}: permission denied. it isn't time.`];
+  },
+  exit: () => ["there is no exit. only launch."],
+  rm: () => ["nice try."],
+};
+
+form.addEventListener("submit", e => {
+  e.preventDefault();
+  const raw = input.value.trim(); input.value = "";
+  line(`~/classified $ ${raw}`, "p");
+  if (!raw) return;
+  const [name, ...args] = raw.split(/\s+/);
+  const fn = COMMANDS[name.toLowerCase()];
+  const res = fn ? fn(args) : [`${name}: command not found. type 'help'.`];
+  for (const r of res) line(r, fn ? "" : "err");
+});
+document.addEventListener("click", () => { if (!form.classList.contains("hidden")) input.focus(); });
+document.fonts.ready.then(boot);
+</script>
+</body>
+</html>
